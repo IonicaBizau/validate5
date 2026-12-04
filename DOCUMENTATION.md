@@ -2,7 +2,8 @@
 
 You can see below the API reference of this module.
 
-### `validate5(forms)`
+### `validate5(forms)` <sup><small><kbd>function</kbd></small></sup>
+
 Handles the submit event on the selected forms.
 
 You may want to extend the `validate5.patterns` object with custom types. By default it has validation for:
@@ -22,45 +23,44 @@ validate5.skips.push(function (c) {
 ```
 
 #### Params
-
 - **String** `forms`: The form(s) selector you want to automagically validate on submit.
 
-### `validateInput(input)`
+### `validateInput(input)` <sup><small><kbd>function</kbd></small></sup>
+
 Validates an input element.
 
 #### Params
-
 - **HTMLElement** `input`: The input to validate.
 
 #### Return
 - **Validify** The [`validify`](https://github.com/IonicaBizau/validify) result.
 
-### `inputs(formElm, cb)`
+### `inputs(formElm, cb)` <sup><small><kbd>function</kbd></small></sup>
+
 Iterate the inputs in the provided form.
 
 #### Params
-
 - **HTMLElement** `formElm`: The form element.
 - **Function** `cb`: The callback function.
 
 #### Return
 - **Array** The array of inputs.
 
-### `validateForm(formElm)`
+### `validateForm(formElm)` <sup><small><kbd>function</kbd></small></sup>
+
 Validates the form element.
 
 #### Params
-
 - **HTMLElement** `formElm`: The form element.
 
 #### Return
 - **Array** An array of errors.
 
-### `showErrors(formElm)`
+### `showErrors(formElm)` <sup><small><kbd>function</kbd></small></sup>
+
 Validates the form and displays the errors.
 
 #### Params
-
 - **HTMLElement** `formElm`: The `<form>` element to validate.
 
 #### Return
