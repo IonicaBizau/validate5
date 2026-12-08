@@ -86,6 +86,16 @@ Validates an input element.
 #### Return
 - **Validify** The [`validify`](https://github.com/IonicaBizau/validify) result.
 
+### `radioGroup(input)` <sup><small><kbd>function</kbd></small></sup>
+
+Gets the radio buttons belonging to the same group as the provided one.
+
+#### Params
+- **HTMLElement** `input`: The radio input element.
+
+#### Return
+- **Array** The radio inputs in the same group (same `name`, same form).
+
 ### `inputs(formElm, cb)` <sup><small><kbd>function</kbd></small></sup>
 
 Iterate the inputs in the provided form.
